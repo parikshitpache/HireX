@@ -46,6 +46,3 @@ coverage/
 # Temporary folders
 tmp/
 temp/
-
-# Files with API keys
-backend/features/resume-builder/services/aiService.js
